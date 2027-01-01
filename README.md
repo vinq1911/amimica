@@ -10,6 +10,18 @@ Amimica scans repositories and identifies repetitive code patterns — from exac
 
 Works as a **standalone CLI** and as an **MCP server** for Claude Code and other MCP-compatible editors.
 
+## Who uses it and where
+
+| | |
+|---|---|
+| Who uses it | Developers and AI coding tools, and the local checks (`make ci-local`) of several of our repositories |
+| When | Before and after a refactoring, or whenever you want to find duplicated code |
+| Where it runs | On your own computer, without a network connection |
+
+**What a push, a merge and a tag start:** nothing; there are no workflows here. People build and install it themselves with `make install`.
+
+**Looked after by:** Evil Unicorn.
+
 ## Quick start
 
 ```bash
